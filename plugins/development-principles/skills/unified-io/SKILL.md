@@ -4,6 +4,8 @@ description: >-
   Use when designing or building a program's input/output surface — CLI flags,
   stdout/stderr, logging, diagnostics, error reporting, machine-readable output,
   quiet or color modes.
+metadata:
+  agent-extensions.tags: principle, event
 ---
 
 # Unified, consistent, ergonomic I/O

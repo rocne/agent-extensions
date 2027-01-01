@@ -2,6 +2,8 @@
 name: tests-verify-intent
 description: >-
   Use when writing, editing, or reviewing tests, fixtures, or test harnesses.
+metadata:
+  agent-extensions.tags: principle, event
 ---
 
 # Tests verify intent — never the code

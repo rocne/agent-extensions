@@ -3,6 +3,8 @@ name: intentional-placement
 description: >-
   Use when creating a file, module, package, or directory, deciding where a piece
   of code belongs, or naming a file, type, function, variable, or symbol.
+metadata:
+  agent-extensions.tags: principle, event
 ---
 
 # Intentional placement & clear naming

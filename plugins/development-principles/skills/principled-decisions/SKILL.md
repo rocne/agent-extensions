@@ -4,6 +4,7 @@ description: >-
   Every decision is principled, never arbitrary — settle what a principle already
   decides, surface only genuine forks, and keep rulings revisable.
 metadata:
+  agent-extensions.tags: principle, pervasive
   agent-extensions.hook: session-start
 ---
 

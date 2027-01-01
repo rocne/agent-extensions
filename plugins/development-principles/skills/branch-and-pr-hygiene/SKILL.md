@@ -3,6 +3,8 @@ name: branch-and-pr-hygiene
 description: >-
   Use when committing, branching, or merging work, or deciding how changes get
   integrated into the main branch (git's pull request / merge, or the equivalent).
+metadata:
+  agent-extensions.tags: principle, event
 ---
 
 # Branch & merge hygiene

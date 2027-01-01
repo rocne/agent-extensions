@@ -5,6 +5,7 @@ description: >-
   serious team would run, when it genuinely improves the result; cut ornamentation
   that doesn't.
 metadata:
+  agent-extensions.tags: principle, pervasive
   agent-extensions.hook: session-start
 ---
 

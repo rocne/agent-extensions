@@ -3,6 +3,8 @@ name: ci-is-the-gate
 description: >-
   Use when setting up or changing CI/CD, release pipelines, or build/publish
   automation, or when migrating or deleting anything.
+metadata:
+  agent-extensions.tags: principle, event
 ---
 
 # Develop with CI/CD — the pipeline is the gate

@@ -4,6 +4,7 @@ description: >-
   Single ownership — one source of truth: every concept, value, and behavior has
   exactly one owner and is defined once.
 metadata:
+  agent-extensions.tags: principle, pervasive
   agent-extensions.hook: session-start
 ---
 

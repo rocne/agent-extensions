@@ -3,6 +3,8 @@ name: release-and-versioning
 description: >-
   Use when setting up releases, choosing a version number, writing a commit or
   merge title that release automation will read, or making a breaking change.
+metadata:
+  agent-extensions.tags: principle, event
 ---
 
 # Release & versioning

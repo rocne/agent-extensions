@@ -4,6 +4,7 @@ description: >-
   Evidence discipline — ground decisions in real authority, not throwaway
   prototypes or incidental scaffolding.
 metadata:
+  agent-extensions.tags: principle, pervasive
   agent-extensions.hook: session-start
 ---
 

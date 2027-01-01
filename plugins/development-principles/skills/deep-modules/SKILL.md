@@ -3,6 +3,8 @@ name: deep-modules
 description: >-
   Use when designing a module, class, interface, API, or public surface and
   deciding what to expose versus hide.
+metadata:
+  agent-extensions.tags: principle, event
 ---
 
 # Deep modules

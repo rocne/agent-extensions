@@ -1,6 +1,9 @@
 ---
 name: pure-representation
 description: Represent modules, data, and concepts by their pure, elegant form, never by convenience. Use when designing types, schemas, APIs, module boundaries, state, or naming; when a shape is chosen because it is easy to serialize, query, render, or patch; or when special cases accumulate around a representation.
+metadata:
+  agent-extensions.tags: principle, pervasive
+  agent-extensions.hook: session-start
 ---
 
 # Pure Representation

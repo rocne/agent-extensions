@@ -6,6 +6,8 @@ description: >-
   problem, instead of assuming you have to build it. Also when adding a
   dependency, following or breaking an ecosystem convention, or deciding whether
   to pull shared code out into one place.
+metadata:
+  agent-extensions.tags: principle, event
 ---
 
 # Leverage what already exists

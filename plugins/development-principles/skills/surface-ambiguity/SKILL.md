@@ -4,6 +4,7 @@ description: >-
   Surface ambiguity instead of resolving it silently — flag conflicts and gaps,
   infer only what the inputs determine, and never invent.
 metadata:
+  agent-extensions.tags: principle, pervasive
   agent-extensions.hook: session-start
 ---
 

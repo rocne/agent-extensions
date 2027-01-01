@@ -4,6 +4,7 @@ description: >-
   Scope discipline — build only what the task needs, leave open questions open,
   and prefer reversible, door-opening choices.
 metadata:
+  agent-extensions.tags: principle, pervasive
   agent-extensions.hook: session-start
 ---
 
